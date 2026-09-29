@@ -6,6 +6,8 @@
   --bg: #f6f8f8;
   --card: #ffffff;
   --line: #dde5e5;
+  --button: #0F6F6D;
+  --button-ink: #ffffff;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -16,6 +18,8 @@
     --bg: #111616;
     --card: #1a2121;
     --line: #2b3535;
+    --button: #3cc2bf;
+    --button-ink: #111616;
   }
 }
 * { box-sizing: border-box; }
@@ -41,6 +45,13 @@ th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line
 th { color: var(--muted); font-weight: 600; }
 .updated, .foot { color: var(--muted); font-size: .9rem; }
 .foot { margin-top: 3em; }
+/* The App Store link sits right under the lead, drawn as a pill so it reads
+   as the page's one action. White on the brand teal is only ~3:1, so the pill
+   uses the darker ink in light mode and dark text on the light teal in dark. */
+.store a {
+  display: inline-block; padding: 8px 18px; border-radius: 999px;
+  background: var(--button); color: var(--button-ink); font-weight: 700; text-decoration: none;
+}
 ul { padding-left: 1.3em; }
 code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; overflow-wrap: anywhere; }
 /* A value like 「1分以内」 or 「9:16・1:1・4:5」 must not break mid-word; the
